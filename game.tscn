@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3 uid="uid://cewu27atxrs2f"]
+
+[ext_resource type="Texture2D" uid="uid://28a2mkll56pf" path="res://icon.svg" id="1_80nbo"]
+
+[node name="Game" type="Node2D"]
+
+[node name="Icon4" type="Sprite2D" parent="."]
+position = Vector2(355.00003, 649.00006)
+scale = Vector2(5.5625005, 9.968751)
+texture = ExtResource("1_80nbo")
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(22, 112)
+texture = ExtResource("1_80nbo")
+
+[node name="Icon2" type="Sprite2D" parent="."]
+position = Vector2(352, 117)
+texture = ExtResource("1_80nbo")
+
+[node name="Icon3" type="Sprite2D" parent="."]
+position = Vector2(705, 125)
+texture = ExtResource("1_80nbo")
